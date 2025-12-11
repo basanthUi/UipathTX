@@ -1,0 +1,8 @@
+InvoiceID,Amount,Vendor,Email
+INV001,2500,ABC Corp,accounts@abc.com
+INV002,-100,XYZ Ltd,billing@xyz.com
+INV003,5000,PQR Traders,finance@pqr.com
+INV004,0,LMN Pvt Ltd,payments@lmn.com
+INV005,3000,,vendor@unknown.com
+INV006,800,Alpha Corp,alpha@corp.com
+INV007,1200,Omega Inc,omega@inc.com

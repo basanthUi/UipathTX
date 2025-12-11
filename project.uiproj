@@ -1,0 +1,6 @@
+{
+  "Name": "RoboticEnterpriseFramework_TX_Queue",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework",
+  "MainFile": "Main.xaml"
+}

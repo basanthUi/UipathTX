@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CyU3-k6PqUyFnfh_IFC17w" Reference="sRupBouwL0eoACPfqU_F2g/tuS5lM5xwU6r7BUd5KM-BA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpachallenge.com" CVScreenId="b6c3ef11-a709-4f71-8485-0afb1ca910d9" CvElementArea="589, 326, 122, 29" CvType="InputBox" DesignTimeRectangle="592, 308, 117, 46" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='nINTN' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='' class='ng-untouched ng-pristine ng-invalid' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='' /&gt;" Guid="15b1122e-f206-4159-90b0-e176de13c938" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Rpa Challenge' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b6c3ef11-a709-4f71-8485-0afb1ca910d9" CvTextArea="591, 291, 91, 12" CvTextArgument="Phone Number" CvType="Text" DesignTimeRectangle="592, 289, 90, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Phone Number' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Phone Number' /&gt;" Guid="251d3847-9ab5-497d-a667-be4ad969997d" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bf9e826c2ea5dc300ae40498684a94a1.png" xmlns="">0mi7DMqioskmLVOkeRR3Ygg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

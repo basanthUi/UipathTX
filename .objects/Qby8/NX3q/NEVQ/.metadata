@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Rpa Challenge - Google Chrome",
+  "Type": "Screen",
+  "Id": "NEVQKLGgBkK-TD_KQ_0TLA",
+  "Reference": "sRupBouwL0eoACPfqU_F2g/NEVQKLGgBkK-TD_KQ_0TLA",
+  "ParentRef": "sRupBouwL0eoACPfqU_F2g/NX3qdWt-gU2Wdnn5DgSm6w",
+  "Created": "2025-12-02T16:49:23.1574763Z",
+  "Updated": "2025-12-02T16:49:23.1574763Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

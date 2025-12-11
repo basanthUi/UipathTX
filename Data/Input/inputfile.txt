@@ -1,0 +1,8 @@
+InvoiceID,Amount,Vendor,Status,ExceptionMessage,Timestamp
+INV001,2500,ABC Corp,Success,,2025-01-12 10:24:42
+INV002,-100,XYZ Ltd,BusinessException,Invalid Amount,2025-01-12 10:25:14
+INV003,5000,PQR Traders,Success,,2025-01-12 10:25:53
+INV004,0,LMN Pvt Ltd,BusinessException,Invalid Amount,2025-01-12 10:26:21
+INV005,3000,,BusinessException,Vendor Missing,2025-01-12 10:26:48
+INV006,800,Alpha Corp,Success,,2025-01-12 10:27:11
+INV007,1200,Omega Inc,Success,,2025-01-12 10:27:40
